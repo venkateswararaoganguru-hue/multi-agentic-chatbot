@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-Agentic Chatbot — UI First</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside class="sidebar">
+  <h1>Multi-Agentic<br>Chatbot</h1>
+  <p class="tag">UI first · RAG + MCP + live data next</p>
+  <h2>Agents</h2>
+  <ul class="agents">
+    <li><span class="dot on"></span> Router <em>routes each question</em></li>
+    <li><span class="dot"></span> RAG Agent <em>searches documents</em></li>
+    <li><span class="dot"></span> MCP Tools <em>calls external tools</em></li>
+    <li><span class="dot"></span> Live Data <em>fetches fresh data</em></li>
+  </ul>
+  <p class="note">Demo UI with mock replies. Backend agents are the next step — see README roadmap.</p>
+</aside>
+<main class="chat">
+  <header><strong>Chat</strong><span id="status">UI demo mode</span></header>
+  <section id="messages" aria-live="polite"></section>
+  <form id="composer">
+    <input id="input" type="text" placeholder="Ask something…" autocomplete="off" aria-label="Message">
+    <button type="submit">Send</button>
+  </form>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
